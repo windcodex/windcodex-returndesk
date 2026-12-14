@@ -2,11 +2,11 @@
 Contributors: windcodex
 Tags: woocommerce returns, refund, rma, return management, woocommerce
 Requires at least: 6.9
-Tested up to: 7.0
-Stable tag: 1.0.4
+Tested up to: 7.2
+Stable tag: 1.0.5
 Requires PHP: 7.4
 WC requires at least: 7.0
-WC tested up to: 10.6
+WC tested up to: 11.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,11 +14,22 @@ Automate WooCommerce returns and refunds. Self-service return portal, email noti
 
 == Description ==
 
+**Give your customers a simple way to ask for returns – and manage every request in one place.**
+
 **WindCodex ReturnDesk** is the free WooCommerce returns and refund plugin that gives your store a complete self-service return management system. Customers submit return requests directly from **My Account → Orders → View** – without emailing support first. You review, approve, or reject requests from a clean WooCommerce admin screen.
 
 No external SaaS, no monthly fee, no complex setup. Configure your return window, eligibility rules, and policy content, then go live in minutes.
 
 **Built for WooCommerce stores that want to automate returns, handle refund requests, and deliver a more professional post-purchase experience.**
+
+= How It Works =
+
+1. Install and activate ReturnDesk.
+2. Go to **WooCommerce → ReturnDesk** and configure return settings.
+3. Set eligibility rules (days, allowed order statuses, sale-item policy).
+4. Add return policy text and return address details.
+5. Customers submit return requests from **My Account → Orders → View** on eligible orders.
+6. Review and manage all requests from the WooCommerce admin return management screens.
 
 = Why Store Owners Choose ReturnDesk =
 
@@ -29,7 +40,7 @@ No external SaaS, no monthly fee, no complex setup. Configure your return window
 * **Keep operations organized** – All return merchandise authorization (RMA) requests in one place. Review, approve, reject, and track from the WooCommerce admin. No spreadsheets.
 * **Professional email notifications** – Fully editable email templates for admin and customer communications. Every status change triggers the right message automatically.
 
-= Key Features =
+= What's Included =
 
 * **Self-service return portal** – Return request button and form embedded in the My Account order view. Customers do not need to leave your site.
 * **Eligibility rules** – Set return window in days, restrict eligible order statuses, and control whether sale items qualify.
@@ -53,7 +64,7 @@ No external SaaS, no monthly fee, no complex setup. Configure your return window
 * **Email tools** – Live preview (desktop/mobile) and test email sender.
 * **Request management** – Search and filter request list, approve/reject pending requests, delete requests, view attachments.
 
-= Use Cases =
+= Who Uses ReturnDesk =
 
 * Enforce a WooCommerce return policy automatically – for example a strict 14 or 30-day return window from order date.
 * Accept returns only for completed or delivered orders and block requests on processing or refunded orders.
@@ -62,15 +73,6 @@ No external SaaS, no monthly fee, no complex setup. Configure your return window
 * Provide clear return instructions and a return shipping address to reduce confusion and back-and-forth emails.
 * Collect structured return reason data to identify recurring product issues and reduce future returns.
 * Standardize the return process across multiple staff members so every request is handled consistently.
-
-= How It Works =
-
-1. Install and activate ReturnDesk.
-2. Go to **WooCommerce → ReturnDesk** and configure return settings.
-3. Set eligibility rules (days, allowed order statuses, sale-item policy).
-4. Add return policy text and return address details.
-5. Customers submit return requests from **My Account → Orders → View** on eligible orders.
-6. Review and manage all requests from the WooCommerce admin return management screens.
 
 = Requirements =
 
@@ -83,9 +85,44 @@ No external SaaS, no monthly fee, no complex setup. Configure your return window
 Need auto-approvals, exchanges, store credit, partial returns, or WhatsApp notifications?
 [ReturnDesk Pro is available at windcodex.com](https://windcodex.com/product/woocommerce-returns-plugin/)
 
+= Works With =
+
+* **WooCommerce 7.0 or newer** with WordPress 5.8 and PHP 7.4 or newer
+* **HPOS** – High-Performance Order Storage is supported
+* **Subscription orders** – return requests work on any order type WooCommerce creates, based on your eligibility settings
+* **Translations** – translation ready
+
+= What It Keeps Safe =
+
+* **Permission-checked management** – only users who can manage WooCommerce can approve, reject or manage requests.
+* **Protected customer actions** – cancelling a return request is verified with a security nonce.
+* **No external SaaS** – requests and emails stay on your own site.
+
+= Documentation & Support =
+
+* 📖 [ReturnDesk documentation](https://docs.windcodex.com/docs/returndesk) – setup guides and settings explained
+* 💬 [Support forum](https://wordpress.org/support/plugin/windcodex-returndesk/) – questions and problems, answered on WordPress.org
+* ⭐ [Leave a review](https://wordpress.org/support/plugin/windcodex-returndesk/reviews/#new-post) – it helps other store owners find the plugin
+
+= More Plugins by WindCodex =
+
+* **[GeoBlock](https://wordpress.org/plugins/windcodex-geoblock/)** – Restrict WooCommerce products by country: hide them, block purchase or sell only to chosen countries.
+* **[ScraperBlock](https://wordpress.org/plugins/windcodex-scraperblock/)** – Block AI scrapers, price bots and content theft from your WordPress and WooCommerce site.
+* **[SwitchUser](https://wordpress.org/plugins/windcodex-switchuser/)** – Switch to any user or log in as a customer in one click, with no passwords.
+
+Explore everything at [windcodex.com](https://windcodex.com/).
+
 = Privacy =
 
 ReturnDesk stores return request data – including customer-provided reason and request details – in your WordPress database for return workflow operations. By default, this data is not sent to any third-party service. You are responsible for documenting this data storage in your own privacy policy.
+
+= External Services =
+
+ReturnDesk does not connect to any external service. Return requests are stored on your own site and emails are sent by your own WordPress mail setup.
+
+= Bundled Third-Party Code =
+
+None. ReturnDesk does not bundle third-party libraries, fonts or tracking scripts.
 
 == Installation ==
 
@@ -199,6 +236,12 @@ Yes. ReturnDesk is compatible with WooCommerce High-Performance Order Storage (H
 
 == Changelog ==
 
+= 1.0.5 =
+* Fix: A rejected or cancelled request no longer stops the customer from submitting a new one.
+* Added: "PRO Features" tab that shows what the PRO edition adds. It replaces the PRO banner on the settings page.
+* Improved: Refreshed settings screen: tab icons, a short status summary at the top of each tab, a Save button in each section header and clearer messages.
+* Improved: Tested with WordPress 7.2 and WooCommerce 11.3.
+
 = 1.0.4 =
 * Added: "Docs" link next to "Settings" on the Plugins screen.
 * Added: Support Forum link in the Help menu.
@@ -229,6 +272,9 @@ Yes. ReturnDesk is compatible with WooCommerce High-Performance Order Storage (H
 * POT file included for full translation support.
 
 == Upgrade Notice ==
+
+= 1.0.5 =
+Customers can send a new request after a rejected or cancelled one. Refreshed settings screen. No database changes – safe to update.
 
 = 1.0.4 =
 Adds a Docs link on the Plugins screen and Help menu improvements. No database changes – safe to update.

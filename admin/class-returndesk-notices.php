@@ -1,6 +1,6 @@
 <?php
 /**
- * Admin notices — Pro upsell banner and review request.
+ * Admin notices — review request.
  *
  * @package ReturnDesk
  */
@@ -30,20 +30,6 @@ class ReturnDesk_Notices {
 		$this->render_review_notice();
 	}
 
-	public function render_pro_notice(): void {
-		?>
-		<div class="gg-pro-notice">
-			<p class="gg-pro-notice-text">
-				🚀 <strong><?php esc_html_e( 'ReturnDesk Pro', 'windcodex-returndesk' ); ?></strong>
-				<?php esc_html_e( '— Auto-approvals, exchange requests, store credit, partial returns, WhatsApp notifications, excluded products, and auto-close.', 'windcodex-returndesk' ); ?>
-			</p>
-			<a href="https://windcodex.com/product/woocommerce-returns-plugin/" target="_blank" rel="noopener" class="gg-pro-notice-cta">
-				<?php esc_html_e( 'Explore ReturnDesk Pro →', 'windcodex-returndesk' ); ?>
-			</a>
-		</div>
-		<?php
-	}
-
 	public function render_review_notice(): void {
 		if ( get_option( self::REVIEW_DISMISSED_OPTION, '' ) ) {
 			return;
@@ -68,7 +54,7 @@ class ReturnDesk_Notices {
 		?>
 		<div class="notice notice-info is-dismissible gg-review-notice" id="gg-review-notice">
 			<p class="gg-review-notice-title">
-				<?php esc_html_e( '⭐ Is ReturnDesk saving you time on returns?', 'windcodex-returndesk' ); ?>
+				<svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.15em" aria-hidden="true" focusable="false"><path d="M12 17.75l-6.17 3.25l1.18-6.87l-5-4.87l6.9-1l3.09-6.26l3.09 6.26l6.9 1l-5 4.87l1.18 6.87z"/></svg> <?php esc_html_e( 'Is ReturnDesk saving you time on returns?', 'windcodex-returndesk' ); ?>
 			</p>
 			<p class="gg-review-notice-body">
 				<?php esc_html_e( "You've been using ReturnDesk for 7 days — we hope it's making your return process smoother and saving you hours of manual work.", 'windcodex-returndesk' ); ?>
@@ -80,10 +66,10 @@ class ReturnDesk_Notices {
 				   target="_blank" rel="noopener"
 				   class="gg-review-btn gg-review-btn-primary"
 				   data-gg-review-action="reviewed">
-					<?php esc_html_e( '⭐ Leave a Review', 'windcodex-returndesk' ); ?>
+					<svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.15em" aria-hidden="true" focusable="false"><path d="M12 17.75l-6.17 3.25l1.18-6.87l-5-4.87l6.9-1l3.09-6.26l3.09 6.26l6.9 1l-5 4.87l1.18 6.87z"/></svg> <?php esc_html_e( 'Leave a Review', 'windcodex-returndesk' ); ?>
 				</a>
 				<button type="button" class="gg-review-btn gg-review-btn-secondary" data-gg-review-action="reviewed">
-					<?php esc_html_e( 'I already did ✓', 'windcodex-returndesk' ); ?>
+					<?php esc_html_e( 'I already did', 'windcodex-returndesk' ); ?> <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.15em" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 7"/></svg>
 				</button>
 				<button type="button" class="gg-review-btn gg-review-btn-link" data-gg-review-action="later">
 					<?php esc_html_e( 'Maybe Later', 'windcodex-returndesk' ); ?>
@@ -99,7 +85,7 @@ class ReturnDesk_Notices {
 		check_ajax_referer( 'returndesk_dismiss_review', 'nonce' );
 
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Permission denied.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'You don\'t have access. Ask a site administrator.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		$action = sanitize_key( $_POST['dismiss_action'] ?? 'later' );

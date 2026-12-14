@@ -48,8 +48,7 @@ class ReturnDesk_Loader {
 		$this->add_action( 'wp_ajax_returndesk_send_test_email', $admin, 'ajax_send_test_email' );
 		$this->add_action( 'wp_ajax_returndesk_update_request_status', $admin, 'ajax_update_request_status' );
 		$this->add_action( 'wp_ajax_returndesk_delete_request', $admin, 'ajax_delete_request' );
-		// Notices: Pro upsell + review request (both inline, below header).
-		$this->add_action( 'returndesk_before_settings',             $notices, 'render_pro_notice',    10 );
+		// Notices: review request (inline, below header).
 		$this->add_action( 'returndesk_before_settings',             $notices, 'render_review_notice', 20 );
 		$this->add_action( 'admin_enqueue_scripts',                  $notices, 'localize_nonce' );
 		$this->add_action( 'wp_ajax_returndesk_dismiss_review',      $notices, 'ajax_dismiss' );

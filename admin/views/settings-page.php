@@ -37,26 +37,34 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 		</div>
 		<div class="gg-help-wrap">
 			<button type="button" class="gg-help-btn" id="gg-help-btn" aria-expanded="false" aria-haspopup="true" aria-controls="gg-help-dropdown">
-				<span class="dashicons dashicons-editor-help"></span>
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6v13"/><path d="M12 6v13"/><path d="M21 6v13"/></svg>
 				<?php esc_html_e( 'Help', 'windcodex-returndesk' ); ?>
 			</button>
 			<div class="gg-help-dropdown" id="gg-help-dropdown" hidden>
+				<div class="gg-help-head">
+					<strong><?php esc_html_e( 'Need a hand?', 'windcodex-returndesk' ); ?></strong>
+					<span><?php esc_html_e( 'ReturnDesk help and links', 'windcodex-returndesk' ); ?></span>
+				</div>
 				<a href="https://docs.windcodex.com/docs/returndesk" target="_blank" rel="noopener" class="gg-help-item">
-					<span class="gg-help-item-icon dashicons dashicons-media-document"></span>
+					<svg class="gg-help-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6v13"/><path d="M12 6v13"/><path d="M21 6v13"/></svg>
 					<?php esc_html_e( 'Documentation', 'windcodex-returndesk' ); ?>
+					<svg class="gg-help-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/><path d="M11 13l9-9"/><path d="M15 4h5v5"/></svg>
 				</a>
 				<a href="https://wordpress.org/support/plugin/windcodex-returndesk/" target="_blank" rel="noopener" class="gg-help-item">
-					<span class="gg-help-item-icon dashicons dashicons-sos"></span>
+					<svg class="gg-help-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9"/><path d="M15 15l3.35 3.35"/><path d="M9 15l-3.35 3.35"/><path d="M5.65 5.65l3.35 3.35"/><path d="M18.35 5.65l-3.35 3.35"/></svg>
 					<?php esc_html_e( 'Support Forum', 'windcodex-returndesk' ); ?>
+					<svg class="gg-help-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/><path d="M11 13l9-9"/><path d="M15 4h5v5"/></svg>
 				</a>
 				<a href="https://wordpress.org/support/plugin/windcodex-returndesk/reviews/#new-post" target="_blank" rel="noopener" class="gg-help-item">
-					<span class="gg-help-item-icon dashicons dashicons-star-filled"></span>
+					<svg class="gg-help-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 17.75l-6.17 3.25l1.18-6.87l-5-4.87l6.9-1l3.09-6.26l3.09 6.26l6.9 1l-5 4.87l1.18 6.87z"/></svg>
 					<?php esc_html_e( 'Submit a Review', 'windcodex-returndesk' ); ?>
+					<svg class="gg-help-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/><path d="M11 13l9-9"/><path d="M15 4h5v5"/></svg>
 				</a>
-				<a href="https://windcodex.com/product/woocommerce-returns-plugin/" target="_blank" rel="noopener" class="gg-help-item">
-					<span class="gg-help-item-icon dashicons dashicons-awards"></span>
-					<?php esc_html_e( 'Upgrade to Pro', 'windcodex-returndesk' ); ?>
-				</a>
+				<div class="gg-help-foot">
+					<a href="#gg-pro" data-goto-tab="pro" class="gg-help-item">
+						<?php esc_html_e( 'See PRO features', 'windcodex-returndesk' ); ?>
+					</a>
+				</div>
 			</div>
 		</div>
 	</div>
@@ -65,13 +73,43 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 <div class="gg-wrap wrap">
 <?php do_action( 'returndesk_before_settings' ); ?>
 <div class="gg-tabs-nav" role="tablist">
-	<button class="gg-tab-btn gg-tab-active" data-tab="general" data-breadcrumb="General"><?php esc_html_e( 'General', 'windcodex-returndesk' ); ?></button>
-	<button class="gg-tab-btn" data-tab="advanced" data-breadcrumb="Advanced"><?php esc_html_e( 'Advanced', 'windcodex-returndesk' ); ?></button>
-	<button class="gg-tab-btn" data-tab="requests" data-breadcrumb="Requests"><?php esc_html_e( 'Requests', 'windcodex-returndesk' ); ?></button>
+	<button class="gg-tab-btn gg-tab-active" data-tab="general" data-breadcrumb="General"><span class="dashicons dashicons-admin-appearance"></span><?php esc_html_e( 'General', 'windcodex-returndesk' ); ?></button>
+	<button class="gg-tab-btn" data-tab="advanced" data-breadcrumb="Advanced"><span class="dashicons dashicons-admin-generic"></span><?php esc_html_e( 'Advanced', 'windcodex-returndesk' ); ?></button>
+	<button class="gg-tab-btn" data-tab="requests" data-breadcrumb="Requests"><span class="dashicons dashicons-list-view"></span><?php esc_html_e( 'Requests', 'windcodex-returndesk' ); ?></button>
+		<button class="gg-tab-btn" data-tab="pro" data-breadcrumb="<?php esc_attr_e( 'PRO Features', 'windcodex-returndesk' ); ?>"><span class="dashicons dashicons-awards"></span><?php esc_html_e( 'PRO Features', 'windcodex-returndesk' ); ?></button>
 </div>
 
 	<form id="gg-settings-form" method="post">
 		<div class="gg-tab-panel gg-tab-panel-active" data-panel="general">
+			<?php
+			$rd_allowed = array();
+			foreach ( (array) ( $settings['allowed_statuses'] ?? array() ) as $rd_key ) {
+				if ( isset( $statuses[ $rd_key ] ) ) {
+					$rd_allowed[] = $statuses[ $rd_key ];
+				}
+			}
+			?>
+			<div class="gg-info-bar">
+				<span class="dashicons dashicons-info-outline"></span>
+				<div>
+					<?php if ( 'yes' === ( $settings['enable_returns'] ?? 'yes' ) ) : ?>
+						<strong><?php esc_html_e( 'Returns are on.', 'windcodex-returndesk' ); ?></strong>
+						<?php
+						$rd_days = (int) ( $settings['return_window_days'] ?? 30 );
+						printf(
+							/* translators: 1: list of order statuses, 2: number of days */
+							esc_html( _n( 'Customers can request a return for %1$s orders, up to %2$s day after completion (or payment, if not completed yet).', 'Customers can request a return for %1$s orders, up to %2$s days after completion (or payment, if not completed yet).', $rd_days, 'windcodex-returndesk' ) ),
+							'<b>' . esc_html( wp_sprintf( '%l', $rd_allowed ) ) . '</b>',
+							'<b>' . esc_html( (string) $rd_days ) . '</b>'
+						);
+						?>
+						<?php else : ?>
+						<strong><?php esc_html_e( 'Returns are switched off.', 'windcodex-returndesk' ); ?></strong>
+						<?php esc_html_e( 'Customers cannot submit return requests until you turn on Enable returns.', 'windcodex-returndesk' ); ?>
+					<?php endif; ?>
+				</div>
+			</div>
+
 			<div class="gg-card" data-section="common-settings">
 				<div class="gg-card-header">
 					<div>
@@ -101,7 +139,7 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 					</div>
 				</div>
 
-				<div class="gg-form-row gg-form-row-last">
+				<div class="gg-form-row">
 					<div class="gg-row-label">
 						<div class="gg-row-title"><?php esc_html_e( 'Terms & Conditions Page', 'windcodex-returndesk' ); ?></div>
 					</div>
@@ -119,6 +157,14 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 						);
 						?>
 					</div>
+				</div>
+
+				<div class="gg-form-row gg-form-row-last">
+					<div class="gg-row-label">
+						<div class="gg-row-title"><?php esc_html_e( 'Customer Success Message', 'windcodex-returndesk' ); ?></div>
+						<div class="gg-row-hint"><?php esc_html_e( 'Shown after customer submits a request', 'windcodex-returndesk' ); ?></div>
+					</div>
+					<div class="gg-row-body"><input type="text" class="gg-input" name="returndesk_settings[customer_message]" value="<?php echo esc_attr( $settings['customer_message'] ); ?>"></div>
 				</div>
 				</div>
 			</div>
@@ -243,20 +289,22 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 		</div>
 
 		<div class="gg-tab-panel" data-panel="advanced">
-			<div class="gg-card">
-				<div class="gg-card-header">
-					<div>
-						<div class="gg-card-header-title"><?php esc_html_e( 'Customer Experience', 'windcodex-returndesk' ); ?></div>
-						<div class="gg-card-header-sub"><?php esc_html_e( 'Customer-facing response and communication defaults.', 'windcodex-returndesk' ); ?></div>
-					</div>
-				</div>
-
-				<div class="gg-form-row gg-form-row-last">
-					<div class="gg-row-label">
-						<div class="gg-row-title"><?php esc_html_e( 'Customer Success Message', 'windcodex-returndesk' ); ?></div>
-						<div class="gg-row-hint"><?php esc_html_e( 'Shown after customer submits a request', 'windcodex-returndesk' ); ?></div>
-					</div>
-					<div class="gg-row-body"><input type="text" class="gg-input" name="returndesk_settings[customer_message]" value="<?php echo esc_attr( $settings['customer_message'] ); ?>"></div>
+			<?php
+			$rd_email_on    = ( 'yes' === ( $settings['email_enable_new_request_admin'] ?? 'yes' ) ? 1 : 0 )
+				+ ( 'yes' === ( $settings['email_enable_new_request_customer'] ?? 'yes' ) ? 1 : 0 )
+				+ ( 'yes' === ( $settings['email_enable_status_update_customer'] ?? 'yes' ) ? 3 : 0 );
+			$rd_email_total = 5;
+			?>
+			<div class="gg-info-bar">
+				<span class="dashicons dashicons-info-outline"></span>
+				<div>
+					<strong>
+						<?php
+						/* translators: 1: number of emails switched on, 2: total number of emails */
+						echo esc_html( sprintf( _n( '%1$d of %2$d emails is switched on.', '%1$d of %2$d emails are switched on.', $rd_email_on, 'windcodex-returndesk' ), $rd_email_on, $rd_email_total ) );
+						?>
+					</strong>
+					<?php esc_html_e( 'Open a template to preview it or send a test email.', 'windcodex-returndesk' ); ?>
 				</div>
 			</div>
 
@@ -634,6 +682,48 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 		</div>
 
 		<div class="gg-tab-panel" data-panel="requests">
+			<?php
+			$rd_total   = 0;
+			$rd_pending = 0;
+			foreach ( (array) $requests as $rd_row ) {
+				if ( ! is_array( $rd_row ) || 'return' !== sanitize_key( (string) ( $rd_row['request_type'] ?? 'return' ) ) ) {
+					continue;
+				}
+				++$rd_total;
+				if ( 'pending' === sanitize_key( (string) ( $rd_row['status'] ?? 'pending' ) ) ) {
+					++$rd_pending;
+				}
+			}
+			?>
+			<div class="gg-info-bar">
+				<span class="dashicons dashicons-info-outline"></span>
+				<div>
+					<?php if ( $rd_total ) : ?>
+						<strong>
+							<?php
+							if ( $rd_pending ) {
+								/* translators: %d: number of requests waiting */
+								echo esc_html( sprintf( _n( '%d return request is waiting for your review.', '%d return requests are waiting for your review.', $rd_pending, 'windcodex-returndesk' ), $rd_pending ) );
+							} else {
+								esc_html_e( 'No return requests are waiting for review.', 'windcodex-returndesk' );
+							}
+							?>
+						</strong>
+						<?php
+						if ( count( (array) $requests ) >= 50 ) {
+							esc_html_e( 'Counted from your 50 most recent requests.', 'windcodex-returndesk' );
+						} else {
+							/* translators: %d: number of return requests */
+							echo esc_html( sprintf( _n( '%d return request received so far.', '%d return requests received so far.', $rd_total, 'windcodex-returndesk' ), $rd_total ) );
+						}
+						?>
+					<?php else : ?>
+						<strong><?php esc_html_e( 'No return requests yet.', 'windcodex-returndesk' ); ?></strong>
+						<?php esc_html_e( 'New requests from customers will appear here.', 'windcodex-returndesk' ); ?>
+					<?php endif; ?>
+				</div>
+			</div>
+
 			<div class="gg-card">
 				<div class="gg-card-header">
 					<div>
@@ -882,7 +972,11 @@ if ( class_exists( 'ReturnDesk_Requests_Store' ) ) {
 				<button type="button" id="gg-save-btn" class="gg-btn-primary"><span class="gg-btn-label"><?php esc_html_e( 'Save Settings', 'windcodex-returndesk' ); ?></span></button>
 				<button type="button" id="gg-reset-btn" class="gg-btn-reset"><span class="gg-btn-label"><?php esc_html_e( 'Reset to Defaults', 'windcodex-returndesk' ); ?></span></button>
 			</div>
-			<div class="gg-toast" id="gg-toast"></div>
+			<div class="gg-toast" id="gg-toast" role="status" aria-live="polite" data-close="<?php esc_attr_e( 'Close', 'windcodex-returndesk' ); ?>"></div>
 		</div>
 	</form>
+
+	<div class="gg-tab-panel" data-panel="pro">
+		<?php require __DIR__ . '/tab-pro.php'; ?>
+	</div>
 </div>

@@ -9,14 +9,19 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-29T06:00:33+00:00\n"
+"POT-Creation-Date: 2026-12-09T06:25:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"X-Generator: custom pot script\n"
 "X-Domain: windcodex-returndesk\n"
 
 #. Plugin Name of the plugin
 #: windcodex-returndesk.php
 msgid "WindCodex ReturnDesk"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: windcodex-returndesk.php
+msgid "https://windcodex.com/product/woocommerce-returns-plugin/"
 msgstr ""
 
 #. Description of the plugin
@@ -44,248 +49,235 @@ msgid "ReturnDesk"
 msgstr ""
 
 #: admin/class-returndesk-admin.php:148
-#: admin/views/settings-page.php:622
+#: admin/views/settings-page.php:730
 msgid "Return Requests"
 msgstr ""
 
 #: admin/class-returndesk-admin.php:152
-#: admin/views/settings-page.php:665
+#: admin/views/settings-page.php:773
 msgid "No requests found."
 msgstr ""
 
 #: admin/class-returndesk-admin.php:180
 #: includes/class-returndesk-frontend.php:573
 #: includes/class-returndesk-frontend.php:657
-#: includes/class-returndesk-frontend.php:1868
+#: includes/class-returndesk-frontend.php:1885
 msgid "Return"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:194
-#: admin/class-returndesk-admin.php:221
-#: admin/class-returndesk-admin.php:241
-#: admin/class-returndesk-admin.php:371
-#: admin/class-returndesk-admin.php:626
-#: admin/class-returndesk-admin.php:743
-msgid "Invalid nonce."
+#: admin/class-returndesk-admin.php:207
+#: admin/class-returndesk-admin.php:232
+#: admin/class-returndesk-admin.php:252
+#: admin/class-returndesk-admin.php:382
+#: admin/class-returndesk-admin.php:637
+#: admin/class-returndesk-admin.php:755
+msgid "Your session expired. Reload the page and try again."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:198
-#: admin/class-returndesk-admin.php:225
-#: admin/class-returndesk-admin.php:245
-#: admin/class-returndesk-admin.php:375
-#: admin/class-returndesk-admin.php:630
-#: admin/class-returndesk-admin.php:747
-#: admin/class-returndesk-notices.php:102
-msgid "Permission denied."
+#: admin/class-returndesk-admin.php:211
+#: admin/class-returndesk-admin.php:236
+#: admin/class-returndesk-admin.php:256
+#: admin/class-returndesk-admin.php:386
+#: admin/class-returndesk-admin.php:641
+#: admin/class-returndesk-admin.php:759
+#: admin/class-returndesk-notices.php:88
+msgid "You don't have access. Ask a site administrator."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:213
-msgid "Settings saved successfully."
+#: admin/class-returndesk-admin.php:224
+#: admin/class-returndesk-admin.php:729
+msgid "Settings saved. Your changes are live."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:233
-msgid "Settings reset to defaults."
+#: admin/class-returndesk-admin.php:244
+#: admin/class-returndesk-admin.php:732
+msgid "Settings reset. Default values are back."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:257
+#: admin/class-returndesk-admin.php:268
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:333
+#: admin/class-returndesk-admin.php:344
 msgid "Selected email template is disabled."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:336
+#: admin/class-returndesk-admin.php:347
 msgid "Email subject/body cannot be empty."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:361
-#: admin/class-returndesk-admin.php:731
+#: admin/class-returndesk-admin.php:372
+#: admin/class-returndesk-admin.php:743
 msgid "Could not send test email."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:364
-msgid "Test email sent successfully."
+#: admin/class-returndesk-admin.php:375
+msgid "Test email sent. Check your inbox."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:383
-#: admin/class-returndesk-admin.php:393
-#: admin/class-returndesk-admin.php:635
-#: admin/class-returndesk-admin.php:641
+#: admin/class-returndesk-admin.php:394
+#: admin/class-returndesk-admin.php:404
+#: admin/class-returndesk-admin.php:646
+#: admin/class-returndesk-admin.php:652
 msgid "Invalid request."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:387
+#: admin/class-returndesk-admin.php:398
 msgid "Invalid status."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:396
+#: admin/class-returndesk-admin.php:407
 msgid "Only return requests can be managed in free version."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:406
+#: admin/class-returndesk-admin.php:417
 msgid "Request updated."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:569
-#: admin/class-returndesk-admin.php:996
+#: admin/class-returndesk-admin.php:580
+#: admin/class-returndesk-admin.php:1008
 #: includes/class-returndesk-frontend.php:886
 msgid "Product"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:570
-#: admin/class-returndesk-admin.php:997
-#: admin/views/settings-page.php:831
+#: admin/class-returndesk-admin.php:581
+#: admin/class-returndesk-admin.php:1009
+#: admin/views/settings-page.php:939
 #: includes/class-returndesk-frontend.php:887
 msgid "Price"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:571
-#: admin/views/settings-page.php:830
+#: admin/class-returndesk-admin.php:582
+#: admin/views/settings-page.php:938
 msgid "Quantity"
 msgstr ""
 
 #. translators: %s: phone number
-#: admin/class-returndesk-admin.php:599
-#: admin/class-returndesk-admin.php:613
-#: admin/views/settings-page.php:282
-#: admin/views/settings-page.php:311
-#: includes/class-returndesk-frontend.php:1723
+#: admin/class-returndesk-admin.php:610
+#: admin/class-returndesk-admin.php:624
+#: admin/views/settings-page.php:348
+#: admin/views/settings-page.php:377
+#: includes/class-returndesk-frontend.php:1740
 #, php-format
 msgid "Phone: %s"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:646
-#: admin/class-returndesk-admin.php:723
+#: admin/class-returndesk-admin.php:657
+#: admin/class-returndesk-admin.php:735
 msgid "Could not delete request."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:651
+#: admin/class-returndesk-admin.php:662
 msgid "Request deleted."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:716
+#: admin/class-returndesk-admin.php:728
 msgid "Saving..."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:717
-msgid "Settings saved!"
+#: admin/class-returndesk-admin.php:730
+msgid "Could not save. Please try again."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:718
-msgid "Could not save settings."
-msgstr ""
-
-#: admin/class-returndesk-admin.php:719
+#: admin/class-returndesk-admin.php:731
 msgid "Reset all settings to default values?"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:720
-msgid "Settings reset."
-msgstr ""
-
-#: admin/class-returndesk-admin.php:721
+#: admin/class-returndesk-admin.php:733
 msgid "Could not update request status."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:722
+#: admin/class-returndesk-admin.php:734
 msgid "Delete this request permanently?"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:724
-#: admin/views/settings-page.php:776
-#: admin/views/settings-page.php:778
+#: admin/class-returndesk-admin.php:736
+#: admin/views/settings-page.php:884
+#: admin/views/settings-page.php:886
 msgid "Approve"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:725
-#: admin/views/settings-page.php:780
-#: admin/views/settings-page.php:782
+#: admin/class-returndesk-admin.php:737
+#: admin/views/settings-page.php:888
+#: admin/views/settings-page.php:890
 msgid "Reject"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:726
-#: admin/views/settings-page.php:785
-#: admin/views/settings-page.php:787
+#: admin/class-returndesk-admin.php:738
+#: admin/views/settings-page.php:893
+#: admin/views/settings-page.php:895
 msgid "Delete"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:727
+#: admin/class-returndesk-admin.php:739
 msgid "Attachment Preview"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:728
+#: admin/class-returndesk-admin.php:740
+#: admin/views/settings-page.php:975
 #: includes/class-returndesk-frontend.php:1060
 msgid "Close"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:729
+#: admin/class-returndesk-admin.php:741
 msgid "Back"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:730
+#: admin/class-returndesk-admin.php:742
 msgid "Next"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:732
-#: admin/views/settings-page.php:598
+#: admin/class-returndesk-admin.php:744
+#: admin/views/settings-page.php:664
 msgid "Subject"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:733
+#: admin/class-returndesk-admin.php:745
 msgid "Message"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:876
+#: admin/class-returndesk-admin.php:888
 msgid "This template is currently disabled."
 msgstr ""
 
-#: admin/class-returndesk-admin.php:998
+#: admin/class-returndesk-admin.php:1010
 #: includes/class-returndesk-frontend.php:888
 msgid "Return Quantity"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:1000
+#: admin/class-returndesk-admin.php:1012
 msgid "T-shirt"
 msgstr ""
 
-#: admin/class-returndesk-admin.php:1011
+#: admin/class-returndesk-admin.php:1023
 msgid "Settings"
 msgstr ""
 
-#: admin/class-returndesk-notices.php:37
-msgid "ReturnDesk Pro"
+#: admin/class-returndesk-admin.php:1024
+msgid "Docs"
 msgstr ""
 
-#: admin/class-returndesk-notices.php:38
-msgid "— Auto-approvals, exchange requests, store credit, partial returns, WhatsApp notifications, excluded products, and auto-close."
+#: admin/class-returndesk-notices.php:57
+msgid "Is ReturnDesk saving you time on returns?"
 msgstr ""
 
-#: admin/class-returndesk-notices.php:41
-msgid "Explore ReturnDesk Pro →"
-msgstr ""
-
-#: admin/class-returndesk-notices.php:71
-msgid "⭐ Is ReturnDesk saving you time on returns?"
-msgstr ""
-
-#: admin/class-returndesk-notices.php:74
+#: admin/class-returndesk-notices.php:60
 msgid "You've been using ReturnDesk for 7 days — we hope it's making your return process smoother and saving you hours of manual work."
 msgstr ""
 
-#: admin/class-returndesk-notices.php:76
+#: admin/class-returndesk-notices.php:62
 msgid "If it's been helpful, a quick review on WordPress.org takes less than 2 minutes and helps thousands of other store owners find the plugin."
 msgstr ""
 
-#: admin/class-returndesk-notices.php:83
-msgid "⭐ Leave a Review"
+#: admin/class-returndesk-notices.php:69
+msgid "Leave a Review"
 msgstr ""
 
-#: admin/class-returndesk-notices.php:86
-msgid "I already did ✓"
+#: admin/class-returndesk-notices.php:72
+msgid "I already did"
 msgstr ""
 
-#: admin/class-returndesk-notices.php:89
+#: admin/class-returndesk-notices.php:75
 msgid "Maybe Later"
 msgstr ""
 
@@ -306,7 +298,7 @@ msgid "On hold"
 msgstr ""
 
 #: admin/views/settings-page.php:36
-#: admin/views/settings-page.php:64
+#: admin/views/settings-page.php:76
 msgid "General"
 msgstr ""
 
@@ -314,421 +306,900 @@ msgstr ""
 msgid "Help"
 msgstr ""
 
+#: admin/views/settings-page.php:45
+msgid "Need a hand?"
+msgstr ""
+
 #: admin/views/settings-page.php:46
-msgid "Documentation"
+msgid "ReturnDesk help and links"
 msgstr ""
 
 #: admin/views/settings-page.php:50
+msgid "Documentation"
+msgstr ""
+
+#: admin/views/settings-page.php:55
+msgid "Support Forum"
+msgstr ""
+
+#: admin/views/settings-page.php:60
 msgid "Submit a Review"
 msgstr ""
 
-#: admin/views/settings-page.php:54
-msgid "Upgrade to Pro"
+#: admin/views/settings-page.php:65
+msgid "See PRO features"
 msgstr ""
 
-#: admin/views/settings-page.php:65
+#: admin/views/settings-page.php:77
 msgid "Advanced"
 msgstr ""
 
-#: admin/views/settings-page.php:66
+#: admin/views/settings-page.php:78
+#: admin/views/tab-pro.php:23
+#: admin/views/tab-pro.php:71
 msgid "Requests"
 msgstr ""
 
-#: admin/views/settings-page.php:74
+#: admin/views/settings-page.php:79
+msgid "PRO Features"
+msgstr ""
+
+#: admin/views/settings-page.php:96
+msgid "Returns are on."
+msgstr ""
+
+#. translators: 1: list of order statuses, 2: number of days
+#: admin/views/settings-page.php:101
+#, php-format
+msgid "Customers can request a return for %1$s orders, up to %2$s day after completion (or payment, if not completed yet)."
+msgid_plural "Customers can request a return for %1$s orders, up to %2$s days after completion (or payment, if not completed yet)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/settings-page.php:107
+msgid "Returns are switched off."
+msgstr ""
+
+#: admin/views/settings-page.php:108
+msgid "Customers cannot submit return requests until you turn on Enable returns."
+msgstr ""
+
+#: admin/views/settings-page.php:116
 msgid "Common Settings"
 msgstr ""
 
-#: admin/views/settings-page.php:75
+#: admin/views/settings-page.php:117
 msgid "Shared request rules and order-level eligibility."
 msgstr ""
 
-#: admin/views/settings-page.php:80
+#: admin/views/settings-page.php:122
 msgid "Toggle Common Settings section"
 msgstr ""
 
-#: admin/views/settings-page.php:88
+#: admin/views/settings-page.php:130
 msgid "Allowed Order Statuses"
 msgstr ""
 
-#: admin/views/settings-page.php:89
+#: admin/views/settings-page.php:131
 msgid "Only orders in these statuses can create requests"
 msgstr ""
 
-#: admin/views/settings-page.php:92
+#: admin/views/settings-page.php:134
 msgid "Select order statuses..."
 msgstr ""
 
-#: admin/views/settings-page.php:102
+#: admin/views/settings-page.php:144
 msgid "Terms & Conditions Page"
 msgstr ""
 
-#: admin/views/settings-page.php:110
+#: admin/views/settings-page.php:152
 msgid "-- Select Page --"
 msgstr ""
 
-#: admin/views/settings-page.php:125
-msgid "Return Address"
-msgstr ""
-
-#: admin/views/settings-page.php:126
-msgid "Address shown to customers for return shipments."
-msgstr ""
-
-#: admin/views/settings-page.php:130
-msgid "Address Line 1"
-msgstr ""
-
-#: admin/views/settings-page.php:131
-msgid "Address Line 2"
-msgstr ""
-
-#: admin/views/settings-page.php:132
-msgid "City"
-msgstr ""
-
-#: admin/views/settings-page.php:139
-msgid "Country / State"
-msgstr ""
-
-#: admin/views/settings-page.php:143
-msgid "Select a country / state..."
-msgstr ""
-
-#: admin/views/settings-page.php:149
-msgid "State"
-msgstr ""
-
-#: admin/views/settings-page.php:150
-msgid "Country"
-msgstr ""
-
-#: admin/views/settings-page.php:153
-msgid "Postcode / ZIP"
-msgstr ""
-
-#: admin/views/settings-page.php:154
-msgid "Phone Number"
-msgstr ""
-
-#: admin/views/settings-page.php:160
-msgid "Return Settings"
-msgstr ""
-
-#: admin/views/settings-page.php:161
-msgid "Configure return-specific behavior for your store."
-msgstr ""
-
-#: admin/views/settings-page.php:167
-msgid "Enable Returns"
-msgstr ""
-
-#: admin/views/settings-page.php:168
-msgid "Allow customer initiated return requests"
-msgstr ""
-
-#: admin/views/settings-page.php:177
-msgid "Customers can submit returns"
-msgstr ""
-
-#: admin/views/settings-page.php:178
-msgid "When disabled, return requests are blocked globally."
-msgstr ""
-
-#: admin/views/settings-page.php:186
-msgid "Return Window (days)"
-msgstr ""
-
-#: admin/views/settings-page.php:187
-msgid "Maximum days from order date to allow returns"
-msgstr ""
-
-#: admin/views/settings-page.php:194
-msgid "Allow Returns For Sale Products"
-msgstr ""
-
-#: admin/views/settings-page.php:203
-msgid "Allow returns for discounted/sale items"
-msgstr ""
-
-#: admin/views/settings-page.php:211
-#: includes/class-returndesk-frontend.php:1063
-#: includes/class-returndesk-frontend.php:1426
-msgid "Return Guidelines"
-msgstr ""
-
-#: admin/views/settings-page.php:212
-msgid "HTML allowed. Enter one guideline per line."
-msgstr ""
-
-#: admin/views/settings-page.php:219
-msgid "Return Reasons (one per line)"
-msgstr ""
-
-#: admin/views/settings-page.php:231
-msgid "Customer Experience"
-msgstr ""
-
-#: admin/views/settings-page.php:232
-msgid "Customer-facing response and communication defaults."
-msgstr ""
-
-#: admin/views/settings-page.php:238
+#: admin/views/settings-page.php:164
 msgid "Customer Success Message"
 msgstr ""
 
-#: admin/views/settings-page.php:239
+#: admin/views/settings-page.php:165
 msgid "Shown after customer submits a request"
 msgstr ""
 
-#: admin/views/settings-page.php:248
+#: admin/views/settings-page.php:175
+msgid "Return Address"
+msgstr ""
+
+#: admin/views/settings-page.php:176
+msgid "Address shown to customers for return shipments."
+msgstr ""
+
+#: admin/views/settings-page.php:180
+msgid "Address Line 1"
+msgstr ""
+
+#: admin/views/settings-page.php:181
+msgid "Address Line 2"
+msgstr ""
+
+#: admin/views/settings-page.php:182
+msgid "City"
+msgstr ""
+
+#: admin/views/settings-page.php:189
+msgid "Country / State"
+msgstr ""
+
+#: admin/views/settings-page.php:193
+msgid "Select a country / state..."
+msgstr ""
+
+#: admin/views/settings-page.php:199
+msgid "State"
+msgstr ""
+
+#: admin/views/settings-page.php:200
+msgid "Country"
+msgstr ""
+
+#: admin/views/settings-page.php:203
+msgid "Postcode / ZIP"
+msgstr ""
+
+#: admin/views/settings-page.php:204
+msgid "Phone Number"
+msgstr ""
+
+#: admin/views/settings-page.php:210
+msgid "Return Settings"
+msgstr ""
+
+#: admin/views/settings-page.php:211
+msgid "Configure return-specific behavior for your store."
+msgstr ""
+
+#: admin/views/settings-page.php:217
+msgid "Enable Returns"
+msgstr ""
+
+#: admin/views/settings-page.php:218
+msgid "Allow customer initiated return requests"
+msgstr ""
+
+#: admin/views/settings-page.php:227
+msgid "Customers can submit returns"
+msgstr ""
+
+#: admin/views/settings-page.php:228
+msgid "When disabled, return requests are blocked globally."
+msgstr ""
+
+#: admin/views/settings-page.php:236
+msgid "Return Window (days)"
+msgstr ""
+
+#: admin/views/settings-page.php:237
+msgid "Maximum days from order date to allow returns"
+msgstr ""
+
+#: admin/views/settings-page.php:244
+msgid "Allow Returns For Sale Products"
+msgstr ""
+
+#: admin/views/settings-page.php:253
+msgid "Allow returns for discounted/sale items"
+msgstr ""
+
+#: admin/views/settings-page.php:261
+#: includes/class-returndesk-frontend.php:1063
+#: includes/class-returndesk-frontend.php:1445
+msgid "Return Guidelines"
+msgstr ""
+
+#: admin/views/settings-page.php:262
+msgid "Shown to customers when they submit or view an approved return."
+msgstr ""
+
+#: admin/views/settings-page.php:283
+msgid "Return Reasons (one per line)"
+msgstr ""
+
+#. translators: 1: number of emails switched on, 2: total number of emails
+#: admin/views/settings-page.php:304
+#, php-format
+msgid "%1$d of %2$d emails is switched on."
+msgid_plural "%1$d of %2$d emails are switched on."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/settings-page.php:307
+msgid "Open a template to preview it or send a test email."
+msgstr ""
+
+#: admin/views/settings-page.php:314
 msgid "Email Notifications"
 msgstr ""
 
-#: admin/views/settings-page.php:249
+#: admin/views/settings-page.php:315
 msgid "Manage admin/customer templates and delivery behavior."
 msgstr ""
 
-#: admin/views/settings-page.php:255
+#: admin/views/settings-page.php:321
 msgid "Admin Notification Email"
 msgstr ""
 
-#: admin/views/settings-page.php:256
+#: admin/views/settings-page.php:322
 msgid "Leave blank to use site admin email"
 msgstr ""
 
-#: admin/views/settings-page.php:324
+#: admin/views/settings-page.php:390
 msgid "Email Type"
 msgstr ""
 
-#: admin/views/settings-page.php:325
+#: admin/views/settings-page.php:391
 msgid "Pick a template to edit and preview"
 msgstr ""
 
-#: admin/views/settings-page.php:329
+#: admin/views/settings-page.php:395
 msgid "New Request (Admin)"
 msgstr ""
 
-#: admin/views/settings-page.php:330
+#: admin/views/settings-page.php:396
 msgid "New Request (Customer)"
 msgstr ""
 
-#: admin/views/settings-page.php:331
+#: admin/views/settings-page.php:397
 msgid "Return Approved (Customer)"
 msgstr ""
 
-#: admin/views/settings-page.php:332
+#: admin/views/settings-page.php:398
 msgid "Return Rejected (Customer)"
 msgstr ""
 
-#: admin/views/settings-page.php:333
+#: admin/views/settings-page.php:399
 msgid "Return Cancelled (Customer)"
 msgstr ""
 
-#: admin/views/settings-page.php:341
-#: admin/views/settings-page.php:383
-#: admin/views/settings-page.php:425
-#: admin/views/settings-page.php:467
-#: admin/views/settings-page.php:509
+#: admin/views/settings-page.php:407
+#: admin/views/settings-page.php:449
+#: admin/views/settings-page.php:491
+#: admin/views/settings-page.php:533
+#: admin/views/settings-page.php:575
 msgid "Enable"
 msgstr ""
 
-#: admin/views/settings-page.php:348
+#: admin/views/settings-page.php:414
 msgid "Send admin email when a new request is created"
 msgstr ""
 
-#: admin/views/settings-page.php:355
-#: admin/views/settings-page.php:397
-#: admin/views/settings-page.php:439
-#: admin/views/settings-page.php:481
-#: admin/views/settings-page.php:523
+#: admin/views/settings-page.php:421
+#: admin/views/settings-page.php:463
+#: admin/views/settings-page.php:505
+#: admin/views/settings-page.php:547
+#: admin/views/settings-page.php:589
 msgid "Email Subject"
 msgstr ""
 
-#: admin/views/settings-page.php:361
-#: admin/views/settings-page.php:403
-#: admin/views/settings-page.php:445
-#: admin/views/settings-page.php:487
-#: admin/views/settings-page.php:529
+#: admin/views/settings-page.php:427
+#: admin/views/settings-page.php:469
+#: admin/views/settings-page.php:511
+#: admin/views/settings-page.php:553
+#: admin/views/settings-page.php:595
 msgid "Email Heading"
-msgstr ""
-
-#: admin/views/settings-page.php:366
-#: admin/views/settings-page.php:408
-#: admin/views/settings-page.php:450
-#: admin/views/settings-page.php:492
-#: admin/views/settings-page.php:534
-msgid "Email Content"
-msgstr ""
-
-#: admin/views/settings-page.php:371
-#: admin/views/settings-page.php:413
-#: admin/views/settings-page.php:455
-#: admin/views/settings-page.php:497
-#: admin/views/settings-page.php:539
-msgid "Return Items Title"
-msgstr ""
-
-#: admin/views/settings-page.php:376
-#: admin/views/settings-page.php:418
-#: admin/views/settings-page.php:460
-#: admin/views/settings-page.php:502
-#: admin/views/settings-page.php:544
-msgid "Additional Content"
-msgstr ""
-
-#: admin/views/settings-page.php:390
-msgid "Send customer email after creating request"
 msgstr ""
 
 #: admin/views/settings-page.php:432
 #: admin/views/settings-page.php:474
 #: admin/views/settings-page.php:516
+#: admin/views/settings-page.php:558
+#: admin/views/settings-page.php:600
+msgid "Email Content"
+msgstr ""
+
+#: admin/views/settings-page.php:437
+#: admin/views/settings-page.php:479
+#: admin/views/settings-page.php:521
+#: admin/views/settings-page.php:563
+#: admin/views/settings-page.php:605
+msgid "Return Items Title"
+msgstr ""
+
+#: admin/views/settings-page.php:442
+#: admin/views/settings-page.php:484
+#: admin/views/settings-page.php:526
+#: admin/views/settings-page.php:568
+#: admin/views/settings-page.php:610
+msgid "Additional Content"
+msgstr ""
+
+#: admin/views/settings-page.php:456
+msgid "Send customer email after creating request"
+msgstr ""
+
+#: admin/views/settings-page.php:498
+#: admin/views/settings-page.php:540
+#: admin/views/settings-page.php:582
 msgid "Send customer email on status changes"
 msgstr ""
 
-#: admin/views/settings-page.php:551
+#: admin/views/settings-page.php:617
 msgid "Available Placeholders"
 msgstr ""
 
-#: admin/views/settings-page.php:578
+#: admin/views/settings-page.php:644
 msgid "Desktop preview"
 msgstr ""
 
-#: admin/views/settings-page.php:581
+#: admin/views/settings-page.php:647
 msgid "Mobile preview"
 msgstr ""
 
-#: admin/views/settings-page.php:587
+#: admin/views/settings-page.php:653
 msgid "test@example.com"
 msgstr ""
 
-#: admin/views/settings-page.php:588
+#: admin/views/settings-page.php:654
 msgid "Send a test email"
 msgstr ""
 
-#: admin/views/settings-page.php:594
+#: admin/views/settings-page.php:660
 msgid "To"
 msgstr ""
 
-#: admin/views/settings-page.php:607
+#: admin/views/settings-page.php:673
 msgid "Email preview"
 msgstr ""
 
-#: admin/views/settings-page.php:623
+#. translators: %d: number of requests waiting
+#: admin/views/settings-page.php:706
+#, php-format
+msgid "%d return request is waiting for your review."
+msgid_plural "%d return requests are waiting for your review."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of requests waiting
+#: admin/views/settings-page.php:708
+msgid "No return requests are waiting for review."
+msgstr ""
+
+#: admin/views/settings-page.php:714
+msgid "Counted from your 50 most recent requests."
+msgstr ""
+
+#. translators: %d: number of return requests
+#: admin/views/settings-page.php:717
+#, php-format
+msgid "%d return request received so far."
+msgid_plural "%d return requests received so far."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/settings-page.php:721
+msgid "No return requests yet."
+msgstr ""
+
+#: admin/views/settings-page.php:722
+msgid "New requests from customers will appear here."
+msgstr ""
+
+#: admin/views/settings-page.php:731
 msgid "Latest return requests submitted by customers."
 msgstr ""
 
-#: admin/views/settings-page.php:628
+#: admin/views/settings-page.php:736
 msgid "Search by ID, order, reason..."
 msgstr ""
 
-#: admin/views/settings-page.php:630
+#: admin/views/settings-page.php:738
 msgid "All Statuses"
 msgstr ""
 
-#: admin/views/settings-page.php:639
+#: admin/views/settings-page.php:747
 msgid "ID"
 msgstr ""
 
-#: admin/views/settings-page.php:640
-#: includes/class-returndesk-frontend.php:1780
-#: includes/class-returndesk-frontend.php:1859
+#: admin/views/settings-page.php:748
+#: includes/class-returndesk-frontend.php:1797
+#: includes/class-returndesk-frontend.php:1876
 msgid "Order"
 msgstr ""
 
-#: admin/views/settings-page.php:641
+#: admin/views/settings-page.php:749
 msgid "Type"
 msgstr ""
 
-#: admin/views/settings-page.php:642
+#: admin/views/settings-page.php:750
 msgid "Qty"
 msgstr ""
 
-#: admin/views/settings-page.php:643
-#: includes/class-returndesk-frontend.php:1781
-#: includes/class-returndesk-frontend.php:1867
+#: admin/views/settings-page.php:751
+#: includes/class-returndesk-frontend.php:1798
+#: includes/class-returndesk-frontend.php:1884
 msgid "Status"
 msgstr ""
 
-#: admin/views/settings-page.php:644
-#: includes/class-returndesk-frontend.php:1619
+#: admin/views/settings-page.php:752
+#: includes/class-returndesk-frontend.php:1636
 msgid "Reason"
 msgstr ""
 
-#: admin/views/settings-page.php:645
-#: admin/views/settings-page.php:846
+#: admin/views/settings-page.php:753
+#: admin/views/settings-page.php:954
 msgid "Attachment"
 msgstr ""
 
-#: admin/views/settings-page.php:646
+#: admin/views/settings-page.php:754
 msgid "Date"
 msgstr ""
 
-#: admin/views/settings-page.php:647
-#: includes/class-returndesk-frontend.php:1784
-#: includes/class-returndesk-frontend.php:1874
+#: admin/views/settings-page.php:755
+#: includes/class-returndesk-frontend.php:1801
+#: includes/class-returndesk-frontend.php:1891
 msgid "Actions"
 msgstr ""
 
 #. translators: %d: number of attachments
-#: admin/views/settings-page.php:706
+#: admin/views/settings-page.php:814
 #, php-format
 msgid "%d attachment"
 msgid_plural "%d attachments"
 msgstr[0] ""
 msgstr[1] ""
 
-#: admin/views/settings-page.php:743
+#: admin/views/settings-page.php:851
 msgid "Click to view details"
 msgstr ""
 
-#: admin/views/settings-page.php:761
-#: includes/class-returndesk-frontend.php:1876
+#: admin/views/settings-page.php:869
+#: includes/class-returndesk-frontend.php:1893
 msgid "View"
 msgstr ""
 
-#: admin/views/settings-page.php:797
+#: admin/views/settings-page.php:905
 msgid "Status:"
 msgstr ""
 
-#: admin/views/settings-page.php:800
+#: admin/views/settings-page.php:908
 msgid "Returned Items"
 msgstr ""
 
 #. translators: %d: order item id
-#: admin/views/settings-page.php:809
-#: includes/class-returndesk-frontend.php:2112
+#: admin/views/settings-page.php:917
+#: includes/class-returndesk-frontend.php:2127
 #, php-format
 msgid "Item #%d"
 msgstr ""
 
-#: admin/views/settings-page.php:826
+#: admin/views/settings-page.php:934
 #, php-format
 msgid "Item %d"
 msgstr ""
 
-#: admin/views/settings-page.php:829
+#: admin/views/settings-page.php:937
 msgid "Product Name"
 msgstr ""
 
-#: admin/views/settings-page.php:836
+#: admin/views/settings-page.php:944
 msgid "Return Reason:"
 msgstr ""
 
-#: admin/views/settings-page.php:839
+#: admin/views/settings-page.php:947
 msgid "Return Message:"
 msgstr ""
 
-#: admin/views/settings-page.php:843
+#: admin/views/settings-page.php:951
 msgid "Attachments:"
 msgstr ""
 
-#: admin/views/settings-page.php:864
+#: admin/views/settings-page.php:972
 msgid "Save Settings"
 msgstr ""
 
-#: admin/views/settings-page.php:865
+#: admin/views/settings-page.php:973
 msgid "Reset to Defaults"
+msgstr ""
+
+#: admin/views/tab-pro.php:11
+msgid "Get ReturnDesk PRO"
+msgstr ""
+
+#: admin/views/tab-pro.php:15
+msgid "A customer wants a different size"
+msgstr ""
+
+#: admin/views/tab-pro.php:15
+msgid "A return, then a new order"
+msgstr ""
+
+#: admin/views/tab-pro.php:15
+msgid "One exchange request"
+msgstr ""
+
+#: admin/views/tab-pro.php:16
+msgid "You approve every simple request by hand"
+msgstr ""
+
+#: admin/views/tab-pro.php:16
+msgid "Manual review each time"
+msgstr ""
+
+#: admin/views/tab-pro.php:16
+msgid "Auto-approve returns or exchanges"
+msgstr ""
+
+#: admin/views/tab-pro.php:17
+msgid "Only one of three identical items is coming back"
+msgstr ""
+
+#: admin/views/tab-pro.php:17
+msgid "The whole quantity is requested"
+msgstr ""
+
+#: admin/views/tab-pro.php:17
+msgid "The customer picks the quantity"
+msgstr ""
+
+#: admin/views/tab-pro.php:18
+msgid "Returned items need to go back into stock"
+msgstr ""
+
+#: admin/views/tab-pro.php:18
+msgid "Update stock by hand"
+msgstr ""
+
+#: admin/views/tab-pro.php:18
+msgid "Automatic restock on approval"
+msgstr ""
+
+#: admin/views/tab-pro.php:24
+msgid "Self-service returns from My Account"
+msgstr ""
+
+#: admin/views/tab-pro.php:25
+msgid "Return window, order statuses and sale items"
+msgstr ""
+
+#: admin/views/tab-pro.php:26
+msgid "Exchange requests"
+msgstr ""
+
+#: admin/views/tab-pro.php:27
+msgid "Part quantity requests"
+msgstr ""
+
+#: admin/views/tab-pro.php:28
+msgid "Excluded products and categories"
+msgstr ""
+
+#: admin/views/tab-pro.php:30
+msgid "Handling"
+msgstr ""
+
+#: admin/views/tab-pro.php:31
+msgid "Approve or reject, with email templates"
+msgstr ""
+
+#: admin/views/tab-pro.php:32
+msgid "Auto-approve"
+msgstr ""
+
+#: admin/views/tab-pro.php:33
+msgid "Automatic restock and auto-close"
+msgstr ""
+
+#: admin/views/tab-pro.php:35
+msgid "Refunds"
+msgstr ""
+
+#: admin/views/tab-pro.php:36
+msgid "Store credit coupons"
+msgstr ""
+
+#: admin/views/tab-pro.php:37
+msgid "Shipping fee in the refund amount"
+msgstr ""
+
+#: admin/views/tab-pro.php:42
+msgid "Do I lose my current settings or requests?"
+msgstr ""
+
+#: admin/views/tab-pro.php:42
+msgid "No. PRO uses the same settings and requests. Activating PRO switches the free plugin off and keeps your data."
+msgstr ""
+
+#: admin/views/tab-pro.php:43
+msgid "Does the free plugin keep working?"
+msgstr ""
+
+#: admin/views/tab-pro.php:43
+msgid "Yes. Nothing in the free plugin is limited or time-bound."
+msgstr ""
+
+#: admin/views/tab-pro.php:44
+msgid "What is store credit here?"
+msgstr ""
+
+#: admin/views/tab-pro.php:44
+msgid "A single-use WooCommerce coupon for the approved return amount."
+msgstr ""
+
+#: admin/views/tab-pro.php:45
+msgid "Do customers need a new page?"
+msgstr ""
+
+#: admin/views/tab-pro.php:45
+msgid "No. Requests stay in My Account, on the order screen."
+msgstr ""
+
+#: admin/views/tab-pro.php:48
+msgid "Yes"
+msgstr ""
+
+#: admin/views/tab-pro.php:49
+msgid "No"
+msgstr ""
+
+#: admin/views/tab-pro.php:55
+msgid "ReturnDesk PRO"
+msgstr ""
+
+#: admin/views/tab-pro.php:56
+msgid "Exchanges and faster returns"
+msgstr ""
+
+#: admin/views/tab-pro.php:57
+msgid "Add exchanges, auto-approval and store credit to the return form your customers already use."
+msgstr ""
+
+#: admin/views/tab-pro.php:60
+msgid "See what's included"
+msgstr ""
+
+#: admin/views/tab-pro.php:63
+#: admin/views/tab-pro.php:195
+msgid "14-day money-back guarantee"
+msgstr ""
+
+#: admin/views/tab-pro.php:64
+#: admin/views/tab-pro.php:196
+msgid "Priority email support"
+msgstr ""
+
+#: admin/views/tab-pro.php:71
+msgid "Sample"
+msgstr ""
+
+#: admin/views/tab-pro.php:72
+msgid "Exchange, 1 of 3 items"
+msgstr ""
+
+#: admin/views/tab-pro.php:72
+msgid "Different size"
+msgstr ""
+
+#: admin/views/tab-pro.php:72
+msgid "Auto approved"
+msgstr ""
+
+#: admin/views/tab-pro.php:73
+#: admin/views/tab-pro.php:127
+msgid "Return approved"
+msgstr ""
+
+#: admin/views/tab-pro.php:73
+msgid "Items go back into stock"
+msgstr ""
+
+#: admin/views/tab-pro.php:73
+msgid "Restocked"
+msgstr ""
+
+#: admin/views/tab-pro.php:74
+msgid "No activity for 14 days"
+msgstr ""
+
+#: admin/views/tab-pro.php:74
+msgid "Pending request"
+msgstr ""
+
+#: admin/views/tab-pro.php:74
+#: admin/views/tab-pro.php:139
+msgid "Closed"
+msgstr ""
+
+#: admin/views/tab-pro.php:75
+msgid "Refund with shipping fee"
+msgstr ""
+
+#: admin/views/tab-pro.php:77
+msgid "Inside WooCommerce"
+msgstr ""
+
+#: admin/views/tab-pro.php:78
+#: admin/views/tab-pro.php:125
+#: includes/class-returndesk-frontend.php:2083
+msgid "Store credit"
+msgstr ""
+
+#: admin/views/tab-pro.php:78
+msgid "Single-use coupon"
+msgstr ""
+
+#: admin/views/tab-pro.php:83
+msgid "Offer exchanges"
+msgstr ""
+
+#: admin/views/tab-pro.php:83
+msgid "Not only returns"
+msgstr ""
+
+#: admin/views/tab-pro.php:84
+msgid "Approve automatically"
+msgstr ""
+
+#: admin/views/tab-pro.php:84
+msgid "Skip the manual step"
+msgstr ""
+
+#: admin/views/tab-pro.php:85
+msgid "Keep the sale"
+msgstr ""
+
+#: admin/views/tab-pro.php:85
+msgid "Refund as store credit"
+msgstr ""
+
+#: admin/views/tab-pro.php:89
+msgid "Before and after"
+msgstr ""
+
+#: admin/views/tab-pro.php:90
+msgid "Stop handling every request by hand"
+msgstr ""
+
+#: admin/views/tab-pro.php:96
+msgid "Your situation"
+msgstr ""
+
+#: admin/views/tab-pro.php:97
+#: admin/views/tab-pro.php:105
+msgid "With Free"
+msgstr ""
+
+#: admin/views/tab-pro.php:98
+#: admin/views/tab-pro.php:106
+msgid "With PRO"
+msgstr ""
+
+#: admin/views/tab-pro.php:114
+msgid "What you unlock"
+msgstr ""
+
+#: admin/views/tab-pro.php:115
+msgid "More options for every return"
+msgstr ""
+
+#: admin/views/tab-pro.php:119
+msgid "Exchanges"
+msgstr ""
+
+#: admin/views/tab-pro.php:120
+msgid "Exchanges get their own window, rules, guidelines and reasons."
+msgstr ""
+
+#: admin/views/tab-pro.php:121
+msgid "Return window"
+msgstr ""
+
+#: admin/views/tab-pro.php:121
+msgid "30 days"
+msgstr ""
+
+#: admin/views/tab-pro.php:122
+msgid "Exchange window"
+msgstr ""
+
+#: admin/views/tab-pro.php:122
+msgid "7 days"
+msgstr ""
+
+#: admin/views/tab-pro.php:126
+msgid "On approval, the customer gets a single-use coupon for the amount."
+msgstr ""
+
+#: admin/views/tab-pro.php:127
+msgid "Coupon created"
+msgstr ""
+
+#: admin/views/tab-pro.php:128
+msgid "Can be used"
+msgstr ""
+
+#: admin/views/tab-pro.php:128
+msgid "Once"
+msgstr ""
+
+#: admin/views/tab-pro.php:131
+msgid "Rules and exclusions"
+msgstr ""
+
+#: admin/views/tab-pro.php:132
+msgid "Exclude products or categories, allow part quantities and include shipping in the amount."
+msgstr ""
+
+#: admin/views/tab-pro.php:133
+msgid "Gift cards excluded"
+msgstr ""
+
+#: admin/views/tab-pro.php:133
+msgid "Part quantity"
+msgstr ""
+
+#: admin/views/tab-pro.php:133
+msgid "Shipping fee"
+msgstr ""
+
+#: admin/views/tab-pro.php:136
+msgid "Auto-close"
+msgstr ""
+
+#: admin/views/tab-pro.php:137
+msgid "Close pending requests that go quiet, after the number of days you set."
+msgstr ""
+
+#: admin/views/tab-pro.php:138
+msgid "No activity"
+msgstr ""
+
+#: admin/views/tab-pro.php:138
+msgid "14 days"
+msgstr ""
+
+#: admin/views/tab-pro.php:139
+msgid "Request"
+msgstr ""
+
+#: admin/views/tab-pro.php:144
+msgid "Compare"
+msgstr ""
+
+#: admin/views/tab-pro.php:145
+msgid "Free vs PRO, side by side"
+msgstr ""
+
+#: admin/views/tab-pro.php:151
+msgid "Feature"
+msgstr ""
+
+#: admin/views/tab-pro.php:152
+msgid "Free"
+msgstr ""
+
+#: admin/views/tab-pro.php:152
+msgid "Your plan"
+msgstr ""
+
+#: admin/views/tab-pro.php:153
+msgid "PRO"
+msgstr ""
+
+#: admin/views/tab-pro.php:153
+msgid "Recommended"
+msgstr ""
+
+#: admin/views/tab-pro.php:175
+msgid "Questions before you buy"
+msgstr ""
+
+#: admin/views/tab-pro.php:192
+msgid "Returns and exchanges in one place."
+msgstr ""
+
+#: admin/views/tab-pro.php:193
+msgid "Your current settings and requests move to PRO."
+msgstr ""
+
+#: admin/views/tab-pro.php:198
+msgid "Get started with PRO"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:49
@@ -753,20 +1224,20 @@ msgstr ""
 
 #: includes/class-returndesk-frontend.php:159
 #: includes/class-returndesk-frontend.php:164
-#: includes/class-returndesk-frontend.php:1291
+#: includes/class-returndesk-frontend.php:1310
 msgid "Returns"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:185
-#: includes/class-returndesk-frontend.php:1306
-#: includes/class-returndesk-frontend.php:1572
+#: includes/class-returndesk-frontend.php:1325
+#: includes/class-returndesk-frontend.php:1591
 msgid "Please login to submit a return request."
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:238
-#: includes/class-returndesk-frontend.php:1422
-#: includes/class-returndesk-frontend.php:1423
-#: includes/class-returndesk-frontend.php:1576
+#: includes/class-returndesk-frontend.php:1441
+#: includes/class-returndesk-frontend.php:1442
+#: includes/class-returndesk-frontend.php:1595
 msgid "Return Order"
 msgstr ""
 
@@ -853,7 +1324,7 @@ msgid "Submit a Return Request"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1071
-#: includes/class-returndesk-frontend.php:1435
+#: includes/class-returndesk-frontend.php:1454
 msgid "Return Product"
 msgstr ""
 
@@ -862,28 +1333,28 @@ msgid "Not eligible"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1093
-#: includes/class-returndesk-frontend.php:1451
+#: includes/class-returndesk-frontend.php:1470
 msgid "Qty."
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1103
-#: includes/class-returndesk-frontend.php:1458
+#: includes/class-returndesk-frontend.php:1477
 msgid "Return reason*"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1107
-#: includes/class-returndesk-frontend.php:1462
+#: includes/class-returndesk-frontend.php:1481
 msgid "Please describe your issue*"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1113
-#: includes/class-returndesk-frontend.php:1470
-#: includes/class-returndesk-frontend.php:1471
+#: includes/class-returndesk-frontend.php:1489
+#: includes/class-returndesk-frontend.php:1490
 msgid "Add photo / file"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1122
-#: includes/class-returndesk-frontend.php:1477
+#: includes/class-returndesk-frontend.php:1496
 msgid "Submit Request"
 msgstr ""
 
@@ -893,219 +1364,215 @@ msgstr ""
 
 #. translators: 1: requested quantity, 2: created date
 #: includes/class-returndesk-frontend.php:1187
-#: includes/class-returndesk-frontend.php:1959
+#: includes/class-returndesk-frontend.php:1976
 #, php-format
 msgid "Return - Qty: %1$d - %2$s"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1214
-#: includes/class-returndesk-frontend.php:1995
+#: includes/class-returndesk-frontend.php:2012
 msgid "View attachment"
 msgstr ""
 
 #: includes/class-returndesk-frontend.php:1228
-#: includes/class-returndesk-frontend.php:2020
+#: includes/class-returndesk-frontend.php:2037
 msgid "Cancel"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1278
+#: includes/class-returndesk-frontend.php:1297
 msgid "Please login to access returns."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1292
+#: includes/class-returndesk-frontend.php:1311
 msgid "View and track your return requests. To submit a new request, open an order and click Return."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1293
+#: includes/class-returndesk-frontend.php:1312
 msgid "Go to Orders"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1328
+#: includes/class-returndesk-frontend.php:1347
 msgid "Start Return"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1329
+#: includes/class-returndesk-frontend.php:1348
 msgid "Select an order to submit a return request."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1333
+#: includes/class-returndesk-frontend.php:1352
 msgid "Select order"
 msgstr ""
 
 #. translators: 1: order number, 2: date
-#: includes/class-returndesk-frontend.php:1341
+#: includes/class-returndesk-frontend.php:1360
 #, php-format
 msgid "#%1$s - %2$s"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1351
+#: includes/class-returndesk-frontend.php:1370
 msgid "Load"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1358
+#: includes/class-returndesk-frontend.php:1377
 msgid "We could not find an order matching that ID."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1368
+#: includes/class-returndesk-frontend.php:1387
 #: includes/class-returndesk-restrictions.php:123
 msgid "Returns are currently disabled."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1422
+#: includes/class-returndesk-frontend.php:1441
 msgid "Order View"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1466
+#: includes/class-returndesk-frontend.php:1485
 msgid "Refund method"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1467
-#: includes/class-returndesk-frontend.php:2071
+#: includes/class-returndesk-frontend.php:1486
+#: includes/class-returndesk-frontend.php:2086
 msgid "Original payment method"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1509
+#: includes/class-returndesk-frontend.php:1528
 msgid "Return Center"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1510
+#: includes/class-returndesk-frontend.php:1529
 msgid "Find your order to create and track return requests."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1514
+#: includes/class-returndesk-frontend.php:1533
 msgid "Order ID"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1515
+#: includes/class-returndesk-frontend.php:1534
 msgid "Billing Email (optional)"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1515
+#: includes/class-returndesk-frontend.php:1534
 msgid "Billing Email"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1516
+#: includes/class-returndesk-frontend.php:1535
 msgid "Find Order"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1528
+#: includes/class-returndesk-frontend.php:1547
 msgid "We could not find an order matching those details."
 msgstr ""
 
 #. translators: %d: quantity
-#: includes/class-returndesk-frontend.php:1566
-#: includes/class-returndesk-frontend.php:2129
+#: includes/class-returndesk-frontend.php:1585
+#: includes/class-returndesk-frontend.php:2144
 #, php-format
 msgid "Qty: %d"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1625
+#: includes/class-returndesk-frontend.php:1642
 msgid "Select reason"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1629
+#: includes/class-returndesk-frontend.php:1646
 msgid "Other"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1632
+#: includes/class-returndesk-frontend.php:1649
 msgid "Enter other reason"
 msgstr ""
 
 #. translators: %s: terms page URL
-#: includes/class-returndesk-frontend.php:1653
+#: includes/class-returndesk-frontend.php:1670
 #, php-format
 msgid "I agree to the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">Return Policy terms</a>."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1679
+#: includes/class-returndesk-frontend.php:1696
 msgid "Please accept the return policy terms before submitting request."
 msgstr ""
 
 #. translators: %s: return address
-#: includes/class-returndesk-frontend.php:1694
-#: includes/class-returndesk-frontend.php:1743
+#: includes/class-returndesk-frontend.php:1711
+#: includes/class-returndesk-frontend.php:1760
 #, php-format
 msgid "Return shipping address: %s"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1752
-#: includes/class-returndesk-frontend.php:1771
-#: includes/class-returndesk-frontend.php:1888
-#: includes/class-returndesk-frontend.php:1907
+#: includes/class-returndesk-frontend.php:1769
+#: includes/class-returndesk-frontend.php:1788
+#: includes/class-returndesk-frontend.php:1905
+#: includes/class-returndesk-frontend.php:1924
 msgid "No requests submitted yet."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1775
+#: includes/class-returndesk-frontend.php:1792
 msgid "My Return Requests"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1779
-#: includes/class-returndesk-frontend.php:1855
+#: includes/class-returndesk-frontend.php:1796
+#: includes/class-returndesk-frontend.php:1872
 msgid "Request ID"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1782
-#: includes/class-returndesk-frontend.php:1868
+#: includes/class-returndesk-frontend.php:1799
+#: includes/class-returndesk-frontend.php:1885
 msgid "Request Type"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1783
-#: includes/class-returndesk-frontend.php:1870
+#: includes/class-returndesk-frontend.php:1800
+#: includes/class-returndesk-frontend.php:1887
 msgid "Total"
 msgstr ""
 
 #. translators: %d: item count
-#: includes/class-returndesk-frontend.php:1849
+#: includes/class-returndesk-frontend.php:1866
 #, php-format
 msgid "for %d item"
 msgid_plural "for %d items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-returndesk-frontend.php:1911
+#: includes/class-returndesk-frontend.php:1928
 msgid "Order Requests"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:1972
-#: includes/class-returndesk-frontend.php:1974
+#: includes/class-returndesk-frontend.php:1989
+#: includes/class-returndesk-frontend.php:1991
 msgid "Order:"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:2005
+#: includes/class-returndesk-frontend.php:2022
 msgid "View Order"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:2037
+#: includes/class-returndesk-frontend.php:2054
 msgid "Your return request has been approved. Please proceed with shipping the return item(s) back to us."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:2040
+#: includes/class-returndesk-frontend.php:2057
 msgid "Your return request is submitted and currently under review. We will notify you once it is processed."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:2042
+#: includes/class-returndesk-frontend.php:2059
 msgid "Your return request was not approved. Please contact our support team if you need any help."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:2044
+#: includes/class-returndesk-frontend.php:2061
 msgid "This return request has been cancelled. If needed, you can submit a new return request for this order."
 msgstr ""
 
 #. translators: %s: refund method label
-#: includes/class-returndesk-frontend.php:2052
+#: includes/class-returndesk-frontend.php:2069
 #, php-format
 msgid "Refund method: %s."
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:2068
-msgid "Store credit"
-msgstr ""
-
-#: includes/class-returndesk-frontend.php:2076
+#: includes/class-returndesk-frontend.php:2091
 msgid "Refund method:"
 msgstr ""
 
-#: includes/class-returndesk-frontend.php:2085
+#: includes/class-returndesk-frontend.php:2100
 msgid "Return Product Details"
 msgstr ""
 
@@ -1114,10 +1581,7 @@ msgid "Your return request has been submitted and is being reviewed."
 msgstr ""
 
 #: includes/class-returndesk-restrictions.php:44
-msgid ""
-"Ensure all items are securely packed.\n"
-"Share tracking details after shipment.\n"
-"Refund is processed after inspection."
+msgid "Ensure all items are securely packed.\nShare tracking details after shipment.\nRefund is processed after inspection."
 msgstr ""
 
 #: includes/class-returndesk-restrictions.php:58
@@ -1183,11 +1647,7 @@ msgid "Your Return Request Has Been Approved (Order #{order_id})"
 msgstr ""
 
 #: includes/class-returndesk-restrictions.php:74
-msgid ""
-"Good news! Your request #{request_id} has been approved.\n"
-"\n"
-"Next steps:\n"
-"{return_guidelines}"
+msgid "Good news! Your request #{request_id} has been approved.\n\nNext steps:\n{return_guidelines}"
 msgstr ""
 
 #: includes/class-returndesk-restrictions.php:75
@@ -1207,10 +1667,7 @@ msgid "Your Return Request Was Rejected (Order #{order_id})"
 msgstr ""
 
 #: includes/class-returndesk-restrictions.php:79
-msgid ""
-"Your request #{request_id} could not be approved at this time.\n"
-"\n"
-"If you believe this is a mistake, please contact us with your order details."
+msgid "Your request #{request_id} could not be approved at this time.\n\nIf you believe this is a mistake, please contact us with your order details."
 msgstr ""
 
 #: includes/class-returndesk-restrictions.php:80
@@ -1268,20 +1725,12 @@ msgid "Return Cancelled"
 msgstr ""
 
 #. translators: %s: WooCommerce plugin URL
-#: windcodex-returndesk.php:49
+#: windcodex-returndesk.php:57
 #, php-format
 msgid "<strong>ReturnDesk</strong> requires <a href=\"%s\">WooCommerce</a> to be installed and active."
 msgstr ""
 
 #. translators: %s: ReturnDesk Pro plugin URL
-#: windcodex-returndesk.php:73
+#: windcodex-returndesk.php:81
 msgid "<strong>WindCodex ReturnDesk</strong> cannot be activated while <strong>ReturnDesk Pro</strong> is active."
-msgstr ""
-
-#: admin/class-returndesk-admin.php:1023
-msgid "Docs"
-msgstr ""
-
-#: admin/views/settings-page.php:50
-msgid "Support Forum"
 msgstr ""

@@ -5,7 +5,7 @@
  * Plugin URI:        https://windcodex.com/product/woocommerce-returns-plugin/
  * Tagline:           Returns for WooCommerce
  * Description:       Add a self-service returns workflow to WooCommerce with eligibility rules, a customer portal, and request management.
- * Version:           1.0.4
+ * Version:           1.0.5
  * Author:            WindCodex
  * Author URI:        https://www.windcodex.com
  * License:           GPL v2 or later
@@ -13,17 +13,17 @@
  * Text Domain:       windcodex-returndesk
  * Domain Path:       /languages
  * Requires at least: 6.9
- * Tested up to:      7.0
+ * Tested up to:      7.2
  * Requires PHP:      7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 7.0
- * WC tested up to:   10.6
+ * WC tested up to:   11.3
  *
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RETURNDESK_VERSION',     '1.0.4' );
+define( 'RETURNDESK_VERSION',     '1.0.5' );
 define( 'RETURNDESK_PLUGIN_FILE', __FILE__ );
 define( 'RETURNDESK_PLUGIN_DIR',  plugin_dir_path( __FILE__ ) );
 define( 'RETURNDESK_PLUGIN_URL',  plugin_dir_url( __FILE__ ) );

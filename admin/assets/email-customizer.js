@@ -5,14 +5,58 @@
 	var $form = $('#gg-settings-form');
 	var $toast = $('#gg-toast');
 
-	function showToast(message, isError) {
-		if (!$toast.length) {
-			return;
+	// Save message card: title, optional second line, close button and time bar. Errors stay until closed.
+	function toastCard( el, prefix, message, type, asHtml ) {
+		if ( ! el ) { return; }
+		clearTimeout( el.toastCardTimer );
+		var state = 'saving' === type ? 'info' : ( 'error' === type || 'reset' === type ? type : 'success' );
+		var base  = prefix + '-toast';
+		el.textContent = '';
+		el.className   = base;
+		if ( ! message ) { return; }
+
+		var add = function ( parent, tag, name, text ) {
+			var node = document.createElement( tag );
+			node.className = base + '-' + name;
+			if ( text ) { node[ asHtml ? 'innerHTML' : 'textContent' ] = text; }
+			parent.appendChild( node );
+			return node;
+		};
+		var title = String( message );
+		var note  = '';
+		var two   = title.match( /^([^<]+?[.!?])\s+([^<]+)$/ );
+		if ( two ) {
+			title = two[ 1 ].replace( /\.$/, '' );
+			note  = two[ 2 ];
 		}
-		$toast.text(message).toggleClass('gg-toast-error', !!isError).addClass('gg-toast-show');
-		setTimeout(function () {
-			$toast.removeClass('gg-toast-show');
-		}, 3000);
+
+		add( el, 'span', 'icon' ).setAttribute( 'aria-hidden', 'true' );
+		var body = add( el, 'span', 'body' );
+		add( body, 'span', 'title', title );
+		if ( note ) { add( body, 'span', 'note', note ); }
+
+		var hide = function () {
+			clearTimeout( el.toastCardTimer );
+			el.classList.remove( base + '-show' );
+		};
+		if ( 'info' !== state ) {
+			var close = add( el, 'button', 'close' );
+			close.type = 'button';
+			close.setAttribute( 'aria-label', el.getAttribute( 'data-close' ) || 'Close' );
+			close.addEventListener( 'click', hide );
+		}
+		if ( 'success' === state || 'reset' === state ) {
+			add( el, 'span', 'bar' );
+			el.toastCardTimer = setTimeout( hide, 3000 );
+		}
+
+		el.className = base + ' ' + base + '-' + state;
+		void el.offsetHeight;
+		el.classList.add( base + '-show' );
+	}
+
+	function showToast(message, isError) {
+		toastCard( $toast[ 0 ], 'gg', message, isError ? 'error' : 'success', false );
 	}
 
 	function collectSettings() {
@@ -115,7 +159,7 @@
 			settings: collectSettings()
 		}).done(function (response) {
 			if (response && response.success) {
-				showToast((response.data && response.data.message) ? response.data.message : 'Test email sent.', false);
+				showToast((response.data && response.data.message) ? response.data.message : 'Test email sent. Check your inbox.', false);
 			} else {
 				showToast((response && response.data && response.data.message) || (returndesk_admin && returndesk_admin.i18n && returndesk_admin.i18n.test_email_error) || 'Could not send test email.', true);
 			}

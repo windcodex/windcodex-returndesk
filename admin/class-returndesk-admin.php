@@ -204,11 +204,11 @@ class ReturnDesk_Admin {
 
 	public function ajax_save_settings(): void {
 		if ( ! isset( $_POST['nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['nonce'] ) ), 'returndesk_save_settings' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Invalid nonce.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'Your session expired. Reload the page and try again.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Permission denied.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'You don\'t have access. Ask a site administrator.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		$input = $this->get_post_settings_payload();
@@ -221,7 +221,7 @@ class ReturnDesk_Admin {
 
 		wp_send_json_success(
 			array(
-				'message'  => __( 'Settings saved successfully.', 'windcodex-returndesk' ),
+				'message'  => __( 'Settings saved. Your changes are live.', 'windcodex-returndesk' ),
 				'settings' => $merged,
 			)
 		);
@@ -229,11 +229,11 @@ class ReturnDesk_Admin {
 
 	public function ajax_reset_settings(): void {
 		if ( ! isset( $_POST['nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['nonce'] ) ), 'returndesk_reset_settings' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Invalid nonce.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'Your session expired. Reload the page and try again.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Permission denied.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'You don\'t have access. Ask a site administrator.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		$defaults = ReturnDesk_Restrictions::get_default_settings();
@@ -241,7 +241,7 @@ class ReturnDesk_Admin {
 
 		wp_send_json_success(
 			array(
-				'message'  => __( 'Settings reset to defaults.', 'windcodex-returndesk' ),
+				'message'  => __( 'Settings reset. Default values are back.', 'windcodex-returndesk' ),
 				'settings' => $defaults,
 			)
 		);
@@ -249,11 +249,11 @@ class ReturnDesk_Admin {
 
 	public function ajax_send_test_email(): void {
 		if ( ! isset( $_POST['nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['nonce'] ) ), 'returndesk_send_test_email' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Invalid nonce.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'Your session expired. Reload the page and try again.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Permission denied.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'You don\'t have access. Ask a site administrator.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		$target_email = isset( $_POST['target_email'] ) ? sanitize_email( wp_unslash( $_POST['target_email'] ) ) : '';
@@ -372,18 +372,18 @@ class ReturnDesk_Admin {
 			wp_send_json_error( array( 'message' => __( 'Could not send test email.', 'windcodex-returndesk' ) ), 500 );
 		}
 
-		wp_send_json_success( array( 'message' => __( 'Test email sent successfully.', 'windcodex-returndesk' ) ) );
+		wp_send_json_success( array( 'message' => __( 'Test email sent. Check your inbox.', 'windcodex-returndesk' ) ) );
 	}
 
 	// build_email_preview_html removed (WooCommerce wrapper is used instead).
 
 	public function ajax_update_request_status(): void {
 		if ( ! isset( $_POST['nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['nonce'] ) ), 'returndesk_update_request_status' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Invalid nonce.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'Your session expired. Reload the page and try again.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Permission denied.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'You don\'t have access. Ask a site administrator.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		$request_id = isset( $_POST['request_id'] ) ? absint( wp_unslash( $_POST['request_id'] ) ) : 0;
@@ -634,11 +634,11 @@ class ReturnDesk_Admin {
 
 	public function ajax_delete_request(): void {
 		if ( ! isset( $_POST['nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['nonce'] ) ), 'returndesk_delete_request' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Invalid nonce.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'Your session expired. Reload the page and try again.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Permission denied.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'You don\'t have access. Ask a site administrator.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		$request_id = isset( $_POST['request_id'] ) ? absint( wp_unslash( $_POST['request_id'] ) ) : 0;
@@ -669,7 +669,8 @@ class ReturnDesk_Admin {
 			return;
 		}
 
-		wp_enqueue_style( 'returndesk-admin', RETURNDESK_PLUGIN_URL . 'admin/assets/admin.css', array(), RETURNDESK_VERSION );
+		wp_enqueue_style( 'returndesk-admin', RETURNDESK_PLUGIN_URL . 'admin/assets/admin.css', array(), RETURNDESK_VERSION . '.' . filemtime( RETURNDESK_PLUGIN_DIR . 'admin/assets/admin.css' ) );
+		wp_enqueue_style( 'returndesk-pro-tab', RETURNDESK_PLUGIN_URL . 'admin/assets/pro-tab.css', array( 'returndesk-admin' ), RETURNDESK_VERSION . '.' . filemtime( RETURNDESK_PLUGIN_DIR . 'admin/assets/pro-tab.css' ) );
 
 		$deps = array( 'jquery' );
 		if ( class_exists( 'WooCommerce' ) ) {
@@ -708,7 +709,7 @@ class ReturnDesk_Admin {
 			wp_enqueue_style( 'select2' );
 		}
 
-		wp_enqueue_script( 'returndesk-admin', RETURNDESK_PLUGIN_URL . 'admin/assets/admin.js', $deps, RETURNDESK_VERSION, true );
+		wp_enqueue_script( 'returndesk-admin', RETURNDESK_PLUGIN_URL . 'admin/assets/admin.js', $deps, RETURNDESK_VERSION . '.' . filemtime( RETURNDESK_PLUGIN_DIR . 'admin/assets/admin.js' ), true );
 		wp_enqueue_script( 'returndesk-email-customizer', RETURNDESK_PLUGIN_URL . 'admin/assets/email-customizer.js', array( 'jquery' ), RETURNDESK_VERSION, true );
 		$this->enqueue_inline_styles();
 
@@ -725,10 +726,10 @@ class ReturnDesk_Admin {
 			'settings'    => $settings,
 			'i18n'        => array(
 				'saving'        => __( 'Saving...', 'windcodex-returndesk' ),
-				'saved'         => __( 'Settings saved!', 'windcodex-returndesk' ),
-				'save_error'    => __( 'Could not save settings.', 'windcodex-returndesk' ),
+				'saved'         => __( 'Settings saved. Your changes are live.', 'windcodex-returndesk' ),
+				'save_error'    => __( 'Could not save. Please try again.', 'windcodex-returndesk' ),
 				'reset_confirm' => __( 'Reset all settings to default values?', 'windcodex-returndesk' ),
-				'reset_done'    => __( 'Settings reset.', 'windcodex-returndesk' ),
+				'reset_done'    => __( 'Settings reset. Default values are back.', 'windcodex-returndesk' ),
 				'request_update_error' => __( 'Could not update request status.', 'windcodex-returndesk' ),
 				'request_delete_confirm' => __( 'Delete this request permanently?', 'windcodex-returndesk' ),
 				'request_delete_error' => __( 'Could not delete request.', 'windcodex-returndesk' ),
@@ -751,11 +752,11 @@ class ReturnDesk_Admin {
 
 	public function ajax_email_preview(): void {
 		if ( ! isset( $_POST['nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['nonce'] ) ), 'returndesk_email_preview' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Invalid nonce.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'Your session expired. Reload the page and try again.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_send_json_error( array( 'message' => __( 'Permission denied.', 'windcodex-returndesk' ) ), 403 );
+			wp_send_json_error( array( 'message' => __( 'You don\'t have access. Ask a site administrator.', 'windcodex-returndesk' ) ), 403 );
 		}
 
 		$this->enqueue_preview_styles();
@@ -790,7 +791,7 @@ class ReturnDesk_Admin {
 	}
 
 	private function enqueue_preview_styles(): void {
-		wp_enqueue_style( 'returndesk-admin', RETURNDESK_PLUGIN_URL . 'admin/assets/admin.css', array(), RETURNDESK_VERSION );
+		wp_enqueue_style( 'returndesk-admin', RETURNDESK_PLUGIN_URL . 'admin/assets/admin.css', array(), RETURNDESK_VERSION . '.' . filemtime( RETURNDESK_PLUGIN_DIR . 'admin/assets/admin.css' ) );
 		$this->enqueue_inline_styles();
 	}
 

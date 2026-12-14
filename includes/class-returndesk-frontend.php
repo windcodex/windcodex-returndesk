@@ -228,7 +228,7 @@ class ReturnDesk_Frontend {
 		}
 
 		$requests            = $this->get_cached_order_requests_for_customer( $current_user, (int) $order->get_id() );
-		$has_existing_request = ! empty( $requests );
+		$has_existing_request = $this->has_active_request( $requests );
 
 		echo '<div class="returndesk-portal">';
 		wc_print_notices();
@@ -1259,7 +1259,26 @@ private function create_request_from_order_items( WC_Order $order, array $items,
 			return false;
 		}
 		$requests = $this->get_cached_order_requests_for_customer( $user_id, $order_id );
-		return ! empty( $requests );
+		return $this->has_active_request( $requests );
+	}
+
+	/**
+	 * Whether any request in the list is still active (pending or approved).
+	 * Rejected and cancelled requests don't block a customer from submitting a new one.
+	 *
+	 * @param array $requests Request rows.
+	 */
+	private function has_active_request( array $requests ): bool {
+		foreach ( $requests as $request ) {
+			if ( ! is_array( $request ) ) {
+				continue;
+			}
+			$status = sanitize_key( (string) ( $request['status'] ?? '' ) );
+			if ( in_array( $status, array( 'pending', 'approved' ), true ) ) {
+				return true;
+			}
+		}
+		return false;
 	}
 
 	private function order_has_any_request_for_guest( int $order_id, string $email ): bool {
